@@ -1,0 +1,11 @@
+C:\Users\Erkan\Documents\GitHub\CQRS-Mediatr-BasicProject\CQRS-Mediatr-BasicProject\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\Users\Erkan\Documents\GitHub\CQRS-Mediatr-BasicProject\CQRS-Mediatr-BasicProject\Domain\bin\Debug\net8.0\Domain.dll
+C:\Users\Erkan\Documents\GitHub\CQRS-Mediatr-BasicProject\CQRS-Mediatr-BasicProject\Domain\bin\Debug\net8.0\Domain.pdb
+C:\Users\Erkan\Documents\GitHub\CQRS-Mediatr-BasicProject\CQRS-Mediatr-BasicProject\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erkan\Documents\GitHub\CQRS-Mediatr-BasicProject\CQRS-Mediatr-BasicProject\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\Users\Erkan\Documents\GitHub\CQRS-Mediatr-BasicProject\CQRS-Mediatr-BasicProject\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\Users\Erkan\Documents\GitHub\CQRS-Mediatr-BasicProject\CQRS-Mediatr-BasicProject\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\Erkan\Documents\GitHub\CQRS-Mediatr-BasicProject\CQRS-Mediatr-BasicProject\Domain\obj\Debug\net8.0\Domain.dll
+C:\Users\Erkan\Documents\GitHub\CQRS-Mediatr-BasicProject\CQRS-Mediatr-BasicProject\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\Users\Erkan\Documents\GitHub\CQRS-Mediatr-BasicProject\CQRS-Mediatr-BasicProject\Domain\obj\Debug\net8.0\Domain.pdb
+C:\Users\Erkan\Documents\GitHub\CQRS-Mediatr-BasicProject\CQRS-Mediatr-BasicProject\Domain\obj\Debug\net8.0\ref\Domain.dll
